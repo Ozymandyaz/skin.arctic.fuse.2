@@ -167,6 +167,17 @@
             <onclick condition="Skin.HasSetting(Glass.EnableBorders) + !Skin.HasSetting(Glass.DarkPanels)">Skin.SetBool(Glass.EnableBorders)</onclick>
             <onclick condition="Skin.HasSetting(Glass.EnableBorders) + !Skin.HasSetting(Glass.DarkPanels)">Skin.SetBool(Glass.DarkPanels)</onclick>
         </include>
+
+        <include content="Settings_Button" description="Scale Landscape Thumbnails">
+            <param name="dialog">false</param>
+            <param name="window">skinsettings</param>
+            <param name="baseid">$PARAM[baseid]</param>
+            <param name="id">010</param>
+            <param name="control">radiobutton</param>
+            <label>Scale Landscape Thumbnails</label>
+            <onclick>Skin.ToggleSetting(Thumbnails.ScaleLandscape)</onclick>
+            <selected>Skin.HasSetting(Thumbnails.ScaleLandscape)</selected>
+        </include>
     </include>
 
     <!-- Viewtypes -->

@@ -614,6 +614,7 @@
                 <param name="hidden_button_enabled">$PARAM[hidden_button_enabled]</param>
                 <param name="hidden_button">$PARAM[hidden_button]</param>
                 <param name="use_label2">$PARAM[use_label2]</param>
+                <param name="detailed">Skin.HasSetting(Thumbnails.ScaleLandscape)</param>
                 <nested />
                 <include>List_Landscape_Row_Movement</include>
             </include>
@@ -644,7 +645,7 @@
                 <param name="shadow_colordiffuse">$PARAM[shadow_colordiffuse]</param>
                 <param name="hidden_button_enabled">$PARAM[hidden_button_enabled]</param>
                 <param name="hidden_button">$PARAM[hidden_button]</param>
-                <param name="detailed">true</param>
+                <param name="detailed">Skin.HasSetting(Thumbnails.ScaleLandscape)</param>
                 <nested />
                 <include>List_Landscape_Row_Movement</include>
             </include>
@@ -669,7 +670,7 @@
                 <param name="itemlayout_h">$PARAM[itemlayout_h]</param>
                 <param name="itemlayout_include">Layout_Landscape</param>
                 <param name="diffuse">diffuse/landscape_w560_h310.png</param>
-                <param name="detailed">true</param>
+                <param name="detailed">Skin.HasSetting(Thumbnails.ScaleLandscape)</param>
                 <param name="variation">false</param>
                 <param name="icon">$PARAM[icon]</param>
                 <param name="textcolor">$PARAM[textcolor]</param>
@@ -703,7 +704,7 @@
                 <param name="itemlayout_include">Layout_Landscape</param>
                 <param name="icon">$VAR[Image_Placard_Fanart]</param>
                 <param name="diffuse">diffuse/landscape_w560_h310.png</param>
-                <param name="detailed">true</param>
+                <param name="detailed">Skin.HasSetting(Thumbnails.ScaleLandscape)</param>
                 <param name="variation">true</param>
                 <param name="icon">$PARAM[icon]</param>
                 <param name="textcolor">$PARAM[textcolor]</param>
